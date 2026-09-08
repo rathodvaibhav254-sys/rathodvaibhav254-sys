@@ -115,7 +115,7 @@ Building AI-powered applications that solve real-world problems.
 ## 📫 Connect With Me
 
 - 💼 LinkedIn: https://linkedin.com/in/vaibhav-rathod
-- 📧 Email: your-email@example.com
+- 📧 Email: your- rathodvaibhav254@gmail.com
 
 ---
 
